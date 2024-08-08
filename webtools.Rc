@@ -1,0 +1,14 @@
+#include "Res/aboutDlg.rc"
+#include "Res/webtoolsStr.rc"
+#include "Res/windowDlg.rc"
+#include "Res/webtoolsVer.rc"
+#define MANIFEST 24
+#define IDR_XPMANIFEST1 1
+
+#include "Res/ipfindDlg.rc"
+#include "Res/webtoolsRes.rc"
+#include "Res/mainMnu.rc"
+#include "Res/mainDlg.rc"
+
+IDR_XPMANIFEST1 MANIFEST "Res/xpmanifest.xml"
+

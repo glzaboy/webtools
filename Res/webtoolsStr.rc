@@ -1,0 +1,25 @@
+#define IDM_EXIT			10013
+#define IDM_IPFIND			10031
+#define IDM_SAVE			10012
+#define IDM_READ			10011
+#define IDM_WINDOW			10032
+#define IDM_CLOSESCREEN			10033
+#define IDM_WEB				10211
+#define IDM_DATA			10212
+#define IDM_VIEW			10022
+#define IDM_ABOUT			10042
+#define IDM_ABOUTWINDOW			10041
+STRINGTABLE DISCARDABLE
+BEGIN
+  IDM_EXIT			"安全关闭服务器程序，并退出管理程序。"
+  IDM_IPFIND		"输入一个域名取得域名的所有IP。"
+  IDM_SAVE			"保存程序配置。"
+  IDM_READ			"读取程序配置。"
+  IDM_WINDOW		"隐藏任何您不想看到的窗口。"
+  IDM_CLOSESCREEN		"关闭屏幕以节约用电和保护显示器。"
+  IDM_WEB			"运行或停止网页服务器。"
+  IDM_DATA			"运行或停止数据库。"
+  IDM_VIEW			"切换简单界面或详细界面。"
+  IDM_ABOUT			"关于本程序。"
+  IDM_ABOUTWINDOW		"显示window信息。"
+END

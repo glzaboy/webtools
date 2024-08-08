@@ -1,0 +1,90 @@
+
+;about.dlg
+IDD_DLGABOUT			equ 1004
+IDC_LNK1			equ 1001
+IDC_IMG1			equ 1002
+IDC_BTN1			equ 1003
+IDC_STC1			equ -1
+
+;ipfind.dlg
+IDD_DLGIPFIND			equ 1001
+IDC_STC1			equ -1
+IDC_EDTIP			equ 1002
+IDC_BTNFIND			equ 1003
+IDC_LSTIP			equ 1004
+IDC_STC1			equ -1
+
+;main.dlg
+IDD_DLGmain			equ 1000
+IDC_STC1			equ -1
+IDC_STC1			equ -1
+IDC_STC1			equ -1
+IDC_BTNMORE			equ 1011
+IDC_EDTPRERUN			equ 1001
+IDC_EDTWEB			equ 1003
+IDC_EDTDATA			equ 1007
+IDC_CHKPRUN			equ 1002
+IDC_CHKAUTOWEB			equ 1004
+IDC_CHKAUTODATA			equ 1008
+IDC_RUN				equ 1012
+IDC_STC1			equ -1
+IDC_CBOWEBCLOSETYPE		equ 1005
+IDC_STC1			equ -1
+IDC_CBODATACLOSETYPE		equ 1009
+IDC_EDTWEBCLOSEARG		equ 1006
+IDC_EDTDATACLOSEARG		equ 1010
+IDC_SBRSTATUS			equ 1013
+
+;main.mnu
+IDR_MENU			equ 10000
+IDM_FILE			equ 10001
+IDM_READ			equ 10011
+IDM_SAVE			equ 10012
+IDM_EXIT			equ 10013
+IDM_CONTROL			equ 10002
+IDM_SERVER			equ 10021
+IDM_WEB				equ 10211
+IDM_DATA			equ 10212
+IDM_VIEW			equ 10022
+IDM_TOOLS			equ 10003
+IDM_IPFIND			equ 10031
+IDM_WINDOW			equ 10032
+IDM_CLOSESCREEN			equ 10033
+IDM_HELP			equ 10004
+IDM_ABOUTWINDOW			equ 10041
+IDM_ABOUT			equ 10042
+
+;Res\webtoolsRes.rc
+ip				equ 1001
+app				equ 1000
+drag				equ 1002
+drag2				equ 1003
+pointcur			equ 1004
+win				equ 1005
+run				equ 1006
+stop				equ 1007
+
+;Res\webtoolsStr.rc
+IDM_EXIT			equ 10013
+IDM_IPFIND			equ 10031
+IDM_SAVE			equ 10012
+IDM_READ			equ 10011
+IDM_WINDOW			equ 10032
+IDM_CLOSESCREEN			equ 10033
+IDM_WEB				equ 10211
+IDM_DATA			equ 10212
+IDM_VIEW			equ 10022
+IDM_ABOUT			equ 10042
+IDM_ABOUTWINDOW			equ 10041
+
+;Res\webtoolsVer.rc
+VERINF1				equ 1
+
+;webtools.Rc
+MANIFEST			equ 24
+IDR_XPMANIFEST1			equ 1
+
+;window.dlg
+IDD_DLGWINDOW			equ 1003
+IDC_IMGDRAG			equ 1001
+IDC_STC1			equ -1

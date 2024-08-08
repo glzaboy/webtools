@@ -1,0 +1,16 @@
+#define ip				1001
+#define app				1000
+#define drag				1002
+#define drag2				1003
+#define pointcur			1004
+#define win				1005
+#define run				1006
+#define stop				1007
+ip			ICON      DISCARDABLE "Res/ip.ico"
+app			ICON      DISCARDABLE "Res/AppRun.ico"
+drag			ICON      DISCARDABLE "Res/drag.ico"
+drag2			ICON      DISCARDABLE "Res/drag2.ico"
+pointcur		CURSOR    DISCARDABLE "Res/eye.cur"
+win			ICON      DISCARDABLE "Res/window.ico"
+run			ICON      DISCARDABLE "Res/runing.ico"
+stop			ICON      DISCARDABLE "Res/stop.ico"
